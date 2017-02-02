@@ -3,10 +3,15 @@ ASCII Art for now, and asking clarifying questions about the architecture. I see
 This suggests a number of possible detailed architectures, but if you draw a circle around the whole systems, it should be the same. The difference would be which components are exposed to external APIs and which are strictly internal.
 
 `[ Meta-Currency Applications ]`
+
           `|`
+
           `v`
+
  `-------------------------------`
+
 `|  Ceptr   ->  DHTs (Holochain) |`
+
  `-------------------------------`
 
 Although the state of a set of chains will fully represent some facts of the world for some community of interested agents, it seems to me that application will have to talk directly to the ceptr agents for interpretations of the data in those chains. From the standpoint of applications, the DHTs are the internal storage architecture, just like SQL implementations provide data services to traditional MVC apps (e.g. rails).
